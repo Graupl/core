@@ -150,6 +150,6 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: browser-screenshot-failures
-          path: .vitest-attachments/**/*.png
+          path: .vitest/attachments/**/*.png
           include-hidden-files: true
           if-no-files-found: ignore

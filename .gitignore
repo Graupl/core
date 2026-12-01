@@ -2,5 +2,5 @@ node_modules/
 .DS_Store
 
 # Local macOS browser screenshots.
-tests/components/**/__screenshots__/**/*-darwin.png
+tests/**/__screenshots__/**/*-darwin.png
 .vitest-attachments/

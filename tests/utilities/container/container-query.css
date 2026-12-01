@@ -1,0 +1,5 @@
+@container (min-width: 120px) {
+  .container-query-sample {
+    width: 100px !important;
+  }
+}

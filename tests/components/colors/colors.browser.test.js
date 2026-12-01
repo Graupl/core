@@ -18,7 +18,7 @@ describe("Colors Component", () => {
     if (variant != "default") {
       shades.forEach((shade) => {
         it(`Should match ${variant}-${shade}`, async () => {
-          const screen = render(Component, {
+          const screen = await render(Component, {
             props: {
               attributes: {
                 class: [`bg-${variant}-${shade}`],
@@ -39,7 +39,7 @@ describe("Colors Component", () => {
       });
     } else {
       it("Should match screenshot", async () => {
-        const screen = render(Component, {
+        const screen = await render(Component, {
           props: {
             attributes: {
               "data-testid": "color",

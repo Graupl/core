@@ -12,7 +12,7 @@ const screenshotOptions = {
 
 describe("Tooltip Component", () => {
   it("Should match screenshot when closed", async () => {
-    const screen = render(Component);
+    const screen = await render(Component);
 
     await document.fonts.ready;
 
@@ -24,7 +24,7 @@ describe("Tooltip Component", () => {
   });
 
   it("Should match screenshot when open", async () => {
-    const screen = render(Component, {
+    const screen = await render(Component, {
       props: {
         open: true,
       },

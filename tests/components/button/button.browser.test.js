@@ -11,7 +11,7 @@ const otherStates = states.filter((state) => state !== "focus");
 describe("Button Component", () => {
   describe.for(variants)("%s button", (variant) => {
     it("Should match screenshot with state: focus", async () => {
-      const screen = render(Component, {
+      const screen = await render(Component, {
         props: {
           variant,
           state: "focus",
@@ -35,7 +35,7 @@ describe("Button Component", () => {
     it.each(otherStates)(
       "Should match screenshot with state: %s",
       async (state) => {
-        const screen = render(Component, {
+        const screen = await render(Component, {
           props: {
             variant,
             state,
@@ -57,7 +57,7 @@ describe("Button Component", () => {
 
   describe("anchor button", () => {
     it("Should match screenshot when rendered on an anchor element", async () => {
-      const screen = render(Component, {
+      const screen = await render(Component, {
         props: {
           tag: "a",
         },

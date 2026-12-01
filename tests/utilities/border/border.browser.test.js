@@ -7,7 +7,7 @@ import { Example, box, screenshotOptions } from "../../visual-example.js";
 describe("Border Utilities", () => {
   // https://github.com/Graupl/graupl/issues/349
   it("Should match the screenshot with the border color, style, width, and radius applied", async () => {
-    const screen = render(() =>
+    const screen = await render(() =>
       h(Example, null, () => [
         box({
           class: "bordered",

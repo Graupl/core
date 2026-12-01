@@ -5,7 +5,7 @@ import Component from "./form.js";
 
 describe("Form Component", () => {
   it("Should match screenshot when normal:", async () => {
-    const screen = render(Component);
+    const screen = await render(Component);
 
     await document.fonts.ready;
 
@@ -17,7 +17,7 @@ describe("Form Component", () => {
   });
 
   it("Should match screenshot with changed attributes:", async () => {
-    const screen = render(Component, {
+    const screen = await render(Component, {
       props: {
         value: true,
       },

@@ -7,7 +7,7 @@ import { Example, box, screenshotOptions } from "../../visual-example.js";
 describe("Float Utilities", () => {
   // https://github.com/Graupl/graupl/issues/355
   it("Should match the screenshot with boxes floated to opposite sides", async () => {
-    const screen = render(() =>
+    const screen = await render(() =>
       h(Example, null, () =>
         h(
           "div",

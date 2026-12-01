@@ -4,6 +4,9 @@ import { commands, userEvent } from "vitest/browser";
 import { variants } from "../defaults.js";
 import Component, { TableWithRowHeaders } from "./table.js";
 
+// Keep the pointer and the captured table at the same scale.
+const hoverScreenshotOptions = { screenshotOptions: { style: "" } };
+
 const classes = [
   "bordered",
   "collapsed",
@@ -15,7 +18,7 @@ const classes = [
 describe("Table Component", () => {
   describe.for(variants)("%s table", async (variant) => {
     it("Should match screenshot with responsive-table:", async () => {
-      const screen = render(Component, {
+      const screen = await render(Component, {
         props: {
           attributes: {
             class: [variant],
@@ -48,7 +51,7 @@ describe("Table Component", () => {
     it.each(classes)(
       "Should match screenshot with %s:",
       async (modifierClass) => {
-        const screen = render(Component, {
+        const screen = await render(Component, {
           props: {
             attributes: {
               class: [`${variant}`, `${modifierClass}`],
@@ -59,13 +62,19 @@ describe("Table Component", () => {
         await document.fonts.ready;
 
         if (modifierClass === "hoverable") {
-          const user = userEvent.setup();
-          const cell = screen.getByText("JavaScript frameworks");
+          const table = screen.getByRole("table");
+          const cell = screen.getByRole("cell", {
+            name: "JavaScript frameworks",
+          });
 
-          await user.hover(cell);
-        } else {
-          await commands.movePointerAway();
+          await userEvent.hover(cell);
+
+          await expect(table).toMatchScreenshot(hoverScreenshotOptions);
+
+          return;
         }
+
+        await commands.movePointerAway();
 
         await expect(
           screen.getByTestId("component-test-wrapper")
@@ -78,7 +87,7 @@ describe("Table Component", () => {
 describe("Table header colours", () => {
   // https://github.com/Graupl/graupl/issues/377
   it("keeps row header colours on striped and hovered rows", async () => {
-    const screen = render(TableWithRowHeaders, {
+    const screen = await render(TableWithRowHeaders, {
       props: {
         attributes: {
           class: ["striped-rows", "hoverable"],
@@ -99,12 +108,12 @@ describe("Table header colours", () => {
     await document.fonts.ready;
     await userEvent.hover(hoveredHeader);
 
-    await expect(table).toMatchScreenshot();
+    await expect(table).toMatchScreenshot(hoverScreenshotOptions);
   });
 
   // https://github.com/Graupl/graupl/issues/430
   it("uses the header text colour for bold and italic text", async () => {
-    const screen = render(TableWithRowHeaders, {
+    const screen = await render(TableWithRowHeaders, {
       props: {
         attributes: {
           style: {

@@ -11,7 +11,7 @@ import {
 describe("Object Utilities", () => {
   // https://github.com/Graupl/graupl/issues/364
   it("Should match the screenshot with an image cropped and aligned to the right", async () => {
-    const screen = render(() =>
+    const screen = await render(() =>
       h(Example, null, () =>
         h("img", {
           class: "object-fit-cover object-position-right",

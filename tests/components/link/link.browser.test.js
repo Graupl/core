@@ -8,7 +8,7 @@ const otherStates = states.filter((state) => state !== "focus");
 
 describe("Link Component", () => {
   it("Should match screenshot with state: focus", async () => {
-    const screen = render(Component, {
+    const screen = await render(Component, {
       props: {
         state: "focus",
       },
@@ -26,7 +26,7 @@ describe("Link Component", () => {
   it.each(otherStates)(
     "Should match screenshot with state: %s",
     async (state) => {
-      const screen = render(Component, {
+      const screen = await render(Component, {
         props: {
           state,
         },

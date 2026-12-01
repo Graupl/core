@@ -21,7 +21,7 @@ const ratios = [
 describe("Ratio Utilities", () => {
   // https://github.com/Graupl/graupl/issues/369
   it("Should match the screenshot with each aspect ratio applied", async () => {
-    const screen = render(() =>
+    const screen = await render(() =>
       h(Example, null, () =>
         h(
           "div",
@@ -50,7 +50,7 @@ describe("Ratio Utilities", () => {
 
   // https://github.com/Graupl/graupl/issues/369
   it("Should match the screenshot with an image filling its ratio box", async () => {
-    const screen = render(() =>
+    const screen = await render(() =>
       h(Example, { style: { position: "relative" } }, () =>
         h("div", { style: { width: "92px" } }, [
           h(

@@ -12,7 +12,7 @@ const screenshotOptions = {
 
 describe("Accordion Closed Component", () => {
   it("Should match screenshot", async () => {
-    const screen = render(Component);
+    const screen = await render(Component);
 
     const frame = screen.getByTestId("accordion-frame");
 
@@ -25,7 +25,7 @@ describe("Accordion Closed Component", () => {
 
 describe("Accordion Open Component", () => {
   it("Should match screenshot", async () => {
-    const screen = render(Component, {
+    const screen = await render(Component, {
       props: {
         open: true,
       },

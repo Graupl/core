@@ -7,7 +7,7 @@ import { Example, screenshotOptions } from "../../visual-example.js";
 describe("Color Utilities", () => {
   // https://github.com/Graupl/graupl/issues/351
   it("Should match the screenshot with background and text colors applied", async () => {
-    const screen = render(() =>
+    const screen = await render(() =>
       h(Example, null, () => [
         h(
           "div",

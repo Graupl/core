@@ -11,7 +11,7 @@ describe("Container Layout", () => {
   it.each(sidebarsOptions)(
     "Should match screenshot with sidebars: %s",
     async (sidebars) => {
-      const screen = render(Component, {
+      const screen = await render(Component, {
         props: {
           sidebars,
         },

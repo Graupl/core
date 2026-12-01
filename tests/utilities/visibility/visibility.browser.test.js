@@ -7,7 +7,7 @@ import { Example, box, screenshotOptions } from "../../visual-example.js";
 describe("Visibility Utilities", () => {
   // https://github.com/Graupl/graupl/issues/372
   it("Should match the screenshot when the hidden box still takes up space", async () => {
-    const screen = render(() =>
+    const screen = await render(() =>
       h(Example, null, () =>
         h(
           "div",

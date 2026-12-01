@@ -14,7 +14,7 @@ const screenshotOptions = {
 describe("Disclosure Closed Component", () => {
   describe.for(variants)("%s disclosure", async (variant) => {
     it("Should match screenshot while closed:", async () => {
-      const screen = render(Component, {
+      const screen = await render(Component, {
         props: {
           variant,
         },
@@ -34,7 +34,7 @@ describe("Disclosure Closed Component", () => {
 describe("Disclosure Open Component", () => {
   describe.for(variants)("%s disclosure", async (variant) => {
     it("Should match screenshot while open:", async () => {
-      const screen = render(Component, {
+      const screen = await render(Component, {
         props: {
           open: true,
           variant,

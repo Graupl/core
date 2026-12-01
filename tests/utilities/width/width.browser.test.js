@@ -7,7 +7,7 @@ import { Example, box, screenshotOptions } from "../../visual-example.js";
 describe("Width Utilities", () => {
   // https://github.com/Graupl/graupl/issues/374
   it("Should match the screenshot with width and width limits applied", async () => {
-    const screen = render(() =>
+    const screen = await render(() =>
       h(Example, null, () =>
         h(
           "div",

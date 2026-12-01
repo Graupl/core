@@ -7,7 +7,7 @@ import { Example, box, screenshotOptions } from "../../visual-example.js";
 describe("Flex Utilities", () => {
   // https://github.com/Graupl/graupl/issues/354
   it("Should match the screenshot with direction, wrapping, and item sizing applied", async () => {
-    const screen = render(() =>
+    const screen = await render(() =>
       h(Example, null, () => [
         h(
           "div",

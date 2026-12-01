@@ -7,7 +7,7 @@ import { Example, box, screenshotOptions } from "../../visual-example.js";
 describe("Z Index Utilities", () => {
   // https://github.com/Graupl/graupl/issues/375
   it("Should match the screenshot with overlapping boxes stacked by their z-index", async () => {
-    const screen = render(() =>
+    const screen = await render(() =>
       h(Example, { style: { isolation: "isolate" } }, () =>
         h(
           "div",

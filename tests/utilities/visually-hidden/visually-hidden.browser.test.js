@@ -7,7 +7,7 @@ import { Example, screenshotOptions } from "../../visual-example.js";
 describe("Visually Hidden Utilities", () => {
   // https://github.com/Graupl/graupl/issues/373
   it("Should match the screenshots before and after the link receives keyboard focus", async () => {
-    const screen = render(() =>
+    const screen = await render(() =>
       h(Example, { style: { width: "200px" } }, () => [
         h("span", { class: "visually-hidden" }, "Hidden text"),
         h(

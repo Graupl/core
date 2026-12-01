@@ -7,7 +7,7 @@ import { Example, screenshotOptions } from "../../visual-example.js";
 describe("List Utilities", () => {
   // https://github.com/Graupl/graupl/issues/363
   it("Should match the screenshot with square markers inside the list", async () => {
-    const screen = render(() =>
+    const screen = await render(() =>
       h(Example, null, () =>
         h(
           "ul",

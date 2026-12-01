@@ -5,7 +5,7 @@ import Component from "./list.js";
 
 describe("List Component", () => {
   it("Should match screenshot", async () => {
-    const screen = render(Component);
+    const screen = await render(Component);
 
     await document.fonts.ready;
 

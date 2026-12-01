@@ -7,7 +7,7 @@ import Component from "./alert.js";
 describe("Alert Component", () => {
   describe.for(variants)("%s alert", async (variant) => {
     it("Should match screenshot", async () => {
-      const screen = render(Component, {
+      const screen = await render(Component, {
         props: {
           variant,
         },
@@ -24,7 +24,7 @@ describe("Alert Component", () => {
   });
 
   it("Should match screenshot of the dismiss button", async () => {
-    const screen = render(Component);
+    const screen = await render(Component);
 
     await document.fonts.ready;
 

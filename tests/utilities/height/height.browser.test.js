@@ -7,7 +7,7 @@ import { Example, box, screenshotOptions } from "../../visual-example.js";
 describe("Height Utilities", () => {
   // https://github.com/Graupl/graupl/issues/358
   it("Should match the screenshot with height and height limits applied", async () => {
-    const screen = render(() =>
+    const screen = await render(() =>
       h(Example, null, () =>
         h(
           "div",

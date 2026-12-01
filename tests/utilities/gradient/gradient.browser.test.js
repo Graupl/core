@@ -7,7 +7,7 @@ import { Example, screenshotOptions } from "../../visual-example.js";
 describe("Gradient Utilities", () => {
   // https://github.com/Graupl/graupl/issues/356
   it("Should match the screenshot with linear and radial gradients", async () => {
-    const screen = render(() =>
+    const screen = await render(() =>
       h(Example, null, () => [
         h("div", {
           class:

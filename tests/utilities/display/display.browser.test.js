@@ -7,7 +7,7 @@ import { Example, box, screenshotOptions } from "../../visual-example.js";
 describe("Display Utilities", () => {
   // https://github.com/Graupl/graupl/issues/353
   it("Should match the screenshot with grid boxes, inline-block boxes, and a box removed from the layout", async () => {
-    const screen = render(() =>
+    const screen = await render(() =>
       h(Example, null, () => [
         h(
           "div",

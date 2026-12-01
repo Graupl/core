@@ -7,7 +7,7 @@ import { Example, box, screenshotOptions } from "../../visual-example.js";
 describe("Overflow Utilities", () => {
   // https://github.com/Graupl/graupl/issues/366
   it("Should match the screenshot with overflow clipped on both axes and horizontally", async () => {
-    const screen = render(() =>
+    const screen = await render(() =>
       h(Example, null, () =>
         h(
           "div",

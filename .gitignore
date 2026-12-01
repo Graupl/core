@@ -4,3 +4,4 @@ node_modules/
 # Local macOS browser screenshots.
 tests/**/__screenshots__/**/*-darwin.png
 .vitest-attachments/
+.vitest/

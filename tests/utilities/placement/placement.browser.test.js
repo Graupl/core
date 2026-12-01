@@ -7,7 +7,7 @@ import { Example, box, screenshotOptions } from "../../visual-example.js";
 describe("Placement Utilities", () => {
   // https://github.com/Graupl/graupl/issues/367
   it("Should match the screenshot with grid content and items placed on both axes", async () => {
-    const screen = render(() =>
+    const screen = await render(() =>
       h(Example, null, () => [
         h(
           "div",

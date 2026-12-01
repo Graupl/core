@@ -9,7 +9,7 @@ describe("Card Component", () => {
     // Keep the full card visible once the image has loaded.
     await page.viewport(1920, 1440);
 
-    const screen = render(Component);
+    const screen = await render(Component);
     const image = screen.getByRole("img", { name: "Placeholder image" });
 
     await document.fonts.ready;

@@ -7,7 +7,7 @@ import { Example, box, screenshotOptions } from "../../visual-example.js";
 describe("Block Size Utilities", () => {
   // https://github.com/Graupl/graupl/issues/348
   it("Should match the screenshot with block sizes in vertical writing mode", async () => {
-    const screen = render(() =>
+    const screen = await render(() =>
       h(Example, null, () =>
         h(
           "div",

@@ -7,7 +7,7 @@ import { Example, box, screenshotOptions } from "../../visual-example.js";
 describe("Clear Utilities", () => {
   // https://github.com/Graupl/graupl/issues/350
   it("Should match the screenshot with a box below the floats on both sides", async () => {
-    const screen = render(() =>
+    const screen = await render(() =>
       h(Example, null, () =>
         h(
           "div",

@@ -7,7 +7,7 @@ import { Example, box, screenshotOptions } from "../../visual-example.js";
 describe("Isolation Utilities", () => {
   // https://github.com/Graupl/graupl/issues/361
   it("Should match the screenshot when overlapping boxes form an isolated stacking context", async () => {
-    const screen = render(() =>
+    const screen = await render(() =>
       h(Example, null, () =>
         h(
           "div",

@@ -7,7 +7,7 @@ import { Example, box, screenshotOptions } from "../../visual-example.js";
 describe("Order Utilities", () => {
   // https://github.com/Graupl/graupl/issues/365
   it("Should match the screenshot with flex items placed first and last", async () => {
-    const screen = render(() =>
+    const screen = await render(() =>
       h(Example, null, () =>
         h(
           "div",

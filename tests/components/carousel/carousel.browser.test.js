@@ -5,19 +5,19 @@ import Component from "./carousel.js";
 
 describe("Carousel Component", () => {
   it("Should match screenshot", async () => {
-    const screen = render(Component);
+    const screen = await render(Component, {
+      props: { attributes: { "data-testid": "carousel" } },
+    });
 
     await document.fonts.ready;
 
     await commands.movePointerAway();
 
-    await expect(
-      screen.getByTestId("component-test-wrapper")
-    ).toMatchScreenshot();
+    await expect(screen.getByTestId("carousel")).toMatchScreenshot();
   });
 
   it("Should match screenshot with play", async () => {
-    const screen = render(Component, {
+    const screen = await render(Component, {
       props: {
         play: true,
       },
@@ -33,7 +33,7 @@ describe("Carousel Component", () => {
   });
 
   it("Should match screenshot with a disabled control", async () => {
-    const screen = render(Component, {
+    const screen = await render(Component, {
       props: {
         disabled: true,
       },

@@ -7,7 +7,7 @@ import { Example, screenshotOptions } from "../../visual-example.js";
 describe("Typography Utilities", () => {
   // https://github.com/Graupl/graupl/issues/371
   it("Should match the screenshot with text styles, size, weight, italics, and transformation applied", async () => {
-    const screen = render(() =>
+    const screen = await render(() =>
       h(Example, { style: { fontSize: "20px" } }, () => [
         h("div", { class: "text-paragraph" }, "Paragraph text"),
         h("div", { class: "text-small" }, "Small text"),

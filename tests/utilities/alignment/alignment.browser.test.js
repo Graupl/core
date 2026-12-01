@@ -7,7 +7,7 @@ import { Example, box, screenshotOptions } from "../../visual-example.js";
 describe("Alignment Utilities", () => {
   // https://github.com/Graupl/graupl/issues/346
   it("Should match the screenshot with flex items aligned on the cross axis", async () => {
-    const screen = render(() =>
+    const screen = await render(() =>
       h(Example, null, () =>
         h(
           "div",

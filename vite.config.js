@@ -50,6 +50,19 @@ export default defineConfig({
             },
             expect: {
               toMatchScreenshot: {
+                screenshotOptions: {
+                  // Fit screenshots to the 1280 by 720 window Vitest 4 used.
+                  style: `
+                    iframe[data-vitest="true"] {
+                      transform-origin: top left;
+                      transform: scale(min(
+                        1,
+                        tan(atan2(1280px, var(--viewport-width))),
+                        tan(atan2(720px, var(--viewport-height)))
+                      ));
+                    }
+                  `,
+                },
                 comparatorOptions: {
                   threshold: 0.1,
                   allowedMismatchedPixelRatio: 0.01,

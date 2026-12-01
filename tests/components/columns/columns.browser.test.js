@@ -13,7 +13,7 @@ const sidebarsOptions = ["none", "left", "right", "both"];
 
 describe("Columns Layout", () => {
   it.each(counts)("Should match screenshot with count: %s", async (count) => {
-    const screen = render(Component, {
+    const screen = await render(Component, {
       props: {
         count,
       },
@@ -31,7 +31,7 @@ describe("Columns Layout", () => {
   it.each(counts)(
     "Should match screenshot with fixed with count: %s",
     async (count) => {
-      const screen = render(Component, {
+      const screen = await render(Component, {
         props: {
           count,
           fixed: true,
@@ -54,7 +54,7 @@ describe("Columns Layout", () => {
     // row - that's the whole point of .fixed, and it's invisible in the
     // "fixed with count" loop above since 12 items always fill the row
     // regardless of fixed/not-fixed.
-    const screen = render(Component, {
+    const screen = await render(Component, {
       props: {
         count: 3,
         fixed: true,
@@ -72,7 +72,7 @@ describe("Columns Layout", () => {
   });
 
   it.each(spans)("Should match screenshot with span: %s", async (span) => {
-    const screen = render(Component, {
+    const screen = await render(Component, {
       props: {
         span,
         count: 12,
@@ -91,7 +91,7 @@ describe("Columns Layout", () => {
   it.each(sidebarsOptions)(
     "Should match screenshot in a container with sidebars: %s",
     async (sidebars) => {
-      const screen = render(Component, {
+      const screen = await render(Component, {
         props: {
           sidebars,
         },
@@ -108,7 +108,7 @@ describe("Columns Layout", () => {
   );
 
   it("Stacks columns without overflow in a narrow container", async () => {
-    const screen = render(Component, {
+    const screen = await render(Component, {
       props: { count: 12, span: 2, items: 3 },
     });
     const container = screen.getByTestId("columns-wrapper").element();
@@ -130,7 +130,7 @@ describe("Columns Layout", () => {
   });
 
   it("Uses the minimum width inherited from a parent in a fixed grid", async () => {
-    const screen = render(Component, {
+    const screen = await render(Component, {
       props: { count: 3, fixed: true, items: 1 },
     });
     const container = screen.getByTestId("columns-wrapper").element();
@@ -150,7 +150,7 @@ describe("Columns Layout", () => {
 it.each([false, true])(
   "Fits all 11 columns at the content max width with fixed=%s",
   async (fixed) => {
-    const screen = render(Component, { props: { count: 11, fixed } });
+    const screen = await render(Component, { props: { count: 11, fixed } });
     const wrapper = screen.getByTestId("component-test-wrapper").element();
     wrapper.style.setProperty("--graupl-content-max-width", "1200px");
 

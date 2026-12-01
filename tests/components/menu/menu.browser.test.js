@@ -5,7 +5,7 @@ import Component from "./menu.js";
 
 describe("Menu Closed Component", () => {
   it("Should match screenshot while closed:", async () => {
-    const screen = render(Component);
+    const screen = await render(Component);
 
     const wrapper = screen.getByTestId("component-test-wrapper");
 
@@ -18,7 +18,7 @@ describe("Menu Closed Component", () => {
 
 describe("Menu Open Component", () => {
   it("Should match screenshot while open:", async () => {
-    const screen = render(Component, {
+    const screen = await render(Component, {
       props: {
         open: true,
         attributes: {

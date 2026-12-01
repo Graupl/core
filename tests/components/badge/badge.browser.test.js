@@ -7,7 +7,7 @@ import Component from "./badge.js";
 describe("Badge Component", () => {
   describe.for(variants)("%s badge", async (variant) => {
     it("Should match screenshot", async () => {
-      const screen = render(Component, {
+      const screen = await render(Component, {
         props: {
           variant,
         },

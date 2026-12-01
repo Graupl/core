@@ -8,7 +8,7 @@ import "./container-query.css";
 describe("Container Utilities", () => {
   // https://github.com/Graupl/graupl/issues/352
   it("Should match the screenshot when the example uses its own width for a container query", async () => {
-    const screen = render(() =>
+    const screen = await render(() =>
       h(Example, null, () => [
         h(
           "div",

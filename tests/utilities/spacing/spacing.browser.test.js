@@ -7,7 +7,7 @@ import { Example, box, screenshotOptions } from "../../visual-example.js";
 describe("Spacing Utilities", () => {
   // https://github.com/Graupl/graupl/issues/370
   it("Should match the screenshot with gaps, margins, and padding applied", async () => {
-    const screen = render(() =>
+    const screen = await render(() =>
       h(Example, null, () =>
         h(
           "div",

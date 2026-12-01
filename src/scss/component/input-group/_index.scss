@@ -197,39 +197,39 @@
       $map: (
         // .top
         "#{defaults.$input-group-top-selector}": (
-            grid-template-columns: $input-group-top-grid-template-columns,
-            grid-template-rows: $input-group-top-grid-template-rows
-          ),
+          grid-template-columns: $input-group-top-grid-template-columns,
+          grid-template-rows: $input-group-top-grid-template-rows,
+        ),
         // .bottom
         "#{defaults.$input-group-bottom-selector}": (
-            grid-template-columns: $input-group-bottom-grid-template-columns,
-            grid-template-rows: $input-group-bottom-grid-template-rows
-          ),
+          grid-template-columns: $input-group-bottom-grid-template-columns,
+          grid-template-rows: $input-group-bottom-grid-template-rows,
+        ),
         // .left
         "#{defaults.$input-group-left-selector}": (
-            grid-template-columns: $input-group-left-grid-template-columns,
-            grid-template-rows: $input-group-left-grid-template-rows
-          ),
+          grid-template-columns: $input-group-left-grid-template-columns,
+          grid-template-rows: $input-group-left-grid-template-rows,
+        ),
         // .right
         "#{defaults.$input-group-right-selector}": (
-            grid-template-columns: $input-group-right-grid-template-columns,
-            grid-template-rows: $input-group-right-grid-template-rows
-          ),
+          grid-template-columns: $input-group-right-grid-template-columns,
+          grid-template-rows: $input-group-right-grid-template-rows,
+        ),
         // .inverse
         "#{defaults.$input-group-inverse-selector}": (
-            grid-template-columns: $input-group-left-grid-template-columns,
-            grid-template-rows: $input-group-left-grid-template-rows
-          ),
+          grid-template-columns: $input-group-left-grid-template-columns,
+          grid-template-rows: $input-group-left-grid-template-rows,
+        ),
         // .inline
         "#{defaults.$input-group-inline-selector}": (
-            grid-template-columns: $input-group-inline-grid-template-columns,
-            grid-template-rows: $input-group-inline-grid-template-rows
-          ),
+          grid-template-columns: $input-group-inline-grid-template-columns,
+          grid-template-rows: $input-group-inline-grid-template-rows,
+        ),
         // .stacked
         "#{defaults.$input-group-stacked-selector}": (
-            grid-template-columns: $input-group-stacked-grid-template-columns,
-            grid-template-rows: $input-group-stacked-grid-template-rows
-          ),
+          grid-template-columns: $input-group-stacked-grid-template-columns,
+          grid-template-rows: $input-group-stacked-grid-template-rows,
+        ),
       ),
       $selector-prefix: "",
       $selector-base: "&#{defaults.$modifier-selector-base}",
@@ -280,24 +280,24 @@
         $map: (
           // .left
           "#{defaults.$input-group-left-selector}": (
-              grid-template-columns: $input-group-grid-template-columns,
-              grid-template-rows: $input-group-grid-template-rows
-            ),
+            grid-template-columns: $input-group-grid-template-columns,
+            grid-template-rows: $input-group-grid-template-rows,
+          ),
           // .right
           "#{defaults.$input-group-right-selector}": (
-              grid-template-columns: $input-group-grid-template-columns,
-              grid-template-rows: $input-group-grid-template-rows
-            ),
+            grid-template-columns: $input-group-grid-template-columns,
+            grid-template-rows: $input-group-grid-template-rows,
+          ),
           // .inverse
           "#{defaults.$input-group-inverse-selector}": (
-              grid-template-columns: $input-group-top-grid-template-columns,
-              grid-template-rows: $input-group-top-grid-template-rows
-            ),
+            grid-template-columns: $input-group-top-grid-template-columns,
+            grid-template-rows: $input-group-top-grid-template-rows,
+          ),
           // .inline
           "#{defaults.$input-group-inline-selector}": (
-              grid-template-columns: $input-group-grid-template-columns,
-              grid-template-rows: $input-group-grid-template-rows
-            ),
+            grid-template-columns: $input-group-grid-template-columns,
+            grid-template-rows: $input-group-grid-template-rows,
+          ),
         ),
         $selector-prefix: "",
         $selector-base: "&#{defaults.$modifier-selector-base}",

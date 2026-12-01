@@ -40,7 +40,7 @@ const transforms = [
 
 describe("Typography Component", () => {
   it("Should match the screenshot for b and strong:", async () => {
-    const screen = render(() =>
+    const screen = await render(() =>
       h(
         "p",
         {
@@ -67,7 +67,7 @@ describe("Typography Component", () => {
   });
 
   it("Should match the screenshots for i and em with the default and overridden styles:", async () => {
-    const screen = render(() =>
+    const screen = await render(() =>
       h("p", { "data-testid": "font", style: { width: "fit-content" } }, [
         "Plain text with ",
         h("i", "italic text"),
@@ -94,7 +94,7 @@ describe("Typography Component", () => {
   });
 
   it.each(sizes)("Should match size screenshot with %s:", async (size) => {
-    const screen = render(Component, {
+    const screen = await render(Component, {
       props: {
         attributes: {
           class: [`${size}`],
@@ -113,7 +113,7 @@ describe("Typography Component", () => {
   it.each(headings)(
     "Should match heading screenshot with %s:",
     async (heading) => {
-      const screen = render(Component, {
+      const screen = await render(Component, {
         props: {
           tag: `${heading}`,
           attributes: {
@@ -133,7 +133,7 @@ describe("Typography Component", () => {
   it.each(styles)(
     "Should match styles screenshot with %s:",
     async (utilityClass, inheritedFontStyle) => {
-      const screen = render(() =>
+      const screen = await render(() =>
         h(
           "div",
           {
@@ -167,7 +167,7 @@ describe("Typography Component", () => {
   it.each(weights)(
     "Should match weight screenshot with %s:",
     async (weight) => {
-      const screen = render(Component, {
+      const screen = await render(Component, {
         props: {
           attributes: {
             class: [`${weight}`],
@@ -187,7 +187,7 @@ describe("Typography Component", () => {
   it.each(transforms)(
     "Should match transform screenshot with %s:",
     async (transform) => {
-      const screen = render(Component, {
+      const screen = await render(Component, {
         props: {
           attributes: {
             class: [`${transform}`],

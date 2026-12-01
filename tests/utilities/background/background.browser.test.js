@@ -16,7 +16,7 @@ describe("Background Utilities", () => {
     const image = new Image();
     image.src = stripedImage;
 
-    const screen = render(() =>
+    const screen = await render(() =>
       h(Example, { style: { display: "grid", gap: "8px" } }, () => [
         box({
           class: "bg-position-right bg-repeat-no-repeat bg-size-contain",
@@ -63,7 +63,7 @@ describe("Background Utilities", () => {
 
   // https://github.com/Graupl/graupl/issues/347
   it("Should match the screenshot with the background scrolled with the content", async () => {
-    const screen = render(() =>
+    const screen = await render(() =>
       h(Example, null, () =>
         h(
           "div",

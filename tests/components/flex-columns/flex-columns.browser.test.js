@@ -7,7 +7,7 @@ import Component from "./flex-columns.js";
 
 describe("Flex Columns Layout", () => {
   it("Should match screenshot:", async () => {
-    const screen = render(Component);
+    const screen = await render(Component);
 
     await document.fonts.ready;
 
@@ -19,7 +19,7 @@ describe("Flex Columns Layout", () => {
   });
 
   it("Should match screenshot with a fill column", async () => {
-    const screen = render(Component, {
+    const screen = await render(Component, {
       props: {
         children: [
           h(BasicComponent, {

@@ -7,7 +7,7 @@ import { Example, screenshotOptions } from "../../visual-example.js";
 describe("Grid Utilities", () => {
   // https://github.com/Graupl/graupl/issues/357
   it("Should match the screenshot with grid columns, rows, and spans", async () => {
-    const screen = render(() =>
+    const screen = await render(() =>
       h(Example, null, () =>
         h(
           "div",

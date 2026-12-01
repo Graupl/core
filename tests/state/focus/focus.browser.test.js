@@ -15,7 +15,7 @@ const buttonStyle = {
 describe("Focus State", () => {
   // https://github.com/Graupl/graupl/issues/343
   it("Should match the screenshots before and after the button receives keyboard focus", async () => {
-    const screen = render(() =>
+    const screen = await render(() =>
       h(Example, null, () =>
         h("button", { type: "button", style: buttonStyle }, "Continue")
       )
@@ -37,7 +37,7 @@ describe("Focus State", () => {
 
   // https://github.com/Graupl/graupl/issues/343
   it("Should match the screenshot with the focus class applied", async () => {
-    const screen = render(() =>
+    const screen = await render(() =>
       h(Example, null, () =>
         h(
           "button",

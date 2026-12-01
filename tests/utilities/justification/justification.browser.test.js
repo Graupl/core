@@ -7,7 +7,7 @@ import { Example, box, screenshotOptions } from "../../visual-example.js";
 describe("Justification Utilities", () => {
   // https://github.com/Graupl/graupl/issues/362
   it("Should match the screenshot with content, items, and an individual item justified", async () => {
-    const screen = render(() =>
+    const screen = await render(() =>
       h(Example, null, () => [
         h(
           "div",

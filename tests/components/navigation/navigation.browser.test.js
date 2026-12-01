@@ -5,7 +5,7 @@ import Component from "./navigation.js";
 
 describe("Navigation Component", () => {
   it("Should match screenshot:", async () => {
-    const screen = render(Component, {
+    const screen = await render(Component, {
       props: {
         attributes: { "data-testid": "navigation-row" },
       },

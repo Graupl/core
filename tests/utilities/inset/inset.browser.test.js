@@ -7,7 +7,7 @@ import { Example, box, screenshotOptions } from "../../visual-example.js";
 describe("Inset Utilities", () => {
   // https://github.com/Graupl/graupl/issues/360
   it("Should match the screenshot with boxes inset from different edges", async () => {
-    const screen = render(() =>
+    const screen = await render(() =>
       h(Example, null, () =>
         h(
           "div",

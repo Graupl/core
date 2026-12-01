@@ -27,7 +27,7 @@ describe("Input Group Component", () => {
   it.each(modifiers)(
     "Should match screenshot with modifier: %s",
     async (modifier) => {
-      const screen = render(Component, {
+      const screen = await render(Component, {
         props: {
           modifier: modifier === "default" ? "" : modifier,
         },
@@ -45,7 +45,7 @@ describe("Input Group Component", () => {
 
   describe("select input group", () => {
     it("Should match screenshot", async () => {
-      const screen = render(Component, {
+      const screen = await render(Component, {
         props: {
           modifier: "inline",
           control: "select",
@@ -64,7 +64,7 @@ describe("Input Group Component", () => {
 
   describe("checkbox input group", () => {
     it("Should match screenshot", async () => {
-      const screen = render(Component, {
+      const screen = await render(Component, {
         props: {
           control: "checkbox",
         },

@@ -770,11 +770,11 @@ class Tooltip extends CollapsibleComponent {
       this.currentEvent = "mouse";
 
       if (this.enterDelay > 0) {
-        this._clearTimeout();
         this._setTimeout(() => {
           this.expand();
         }, this.enterDelay);
       } else {
+        this._clearTimeout();
         this.expand();
       }
     });
@@ -791,11 +791,11 @@ class Tooltip extends CollapsibleComponent {
       this.currentEvent = "mouse";
 
       if (this.leaveDelay > 0) {
-        this._clearTimeout();
         this._setTimeout(() => {
           this.collapse();
         }, this.leaveDelay);
       } else {
+        this._clearTimeout();
         this.collapse();
       }
     });

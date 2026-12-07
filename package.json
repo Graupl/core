@@ -142,7 +142,7 @@
     "accessible-menu-4": "npm:accessible-menu@4.5.0",
     "accessible-menu-5": "npm:accessible-menu@5.0.0-beta.7",
     "commit-and-tag-version": "^13.5.0",
-    "commitizen": "^4.3.2",
+    "commitizen": "^5.0.2",
     "cz-conventional-changelog": "^3.3.0",
     "eslint": "10.16.0",
     "eslint-config-prettier": "10.1.9",

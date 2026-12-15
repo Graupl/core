@@ -1,0 +1,270 @@
+// @graupl/core pagination component variables.
+//
+// These values reference CSS custom properties and provide their fallbacks.
+
+@use "../../base/button/variables" as button;
+@use "../../defaults" as root-defaults;
+@use "../../functions/theme";
+@use "../../theme/color/variables" as color;
+@use "../../theme/typography/variables" as typography;
+@use "../../variables" as root-variables;
+@use "sass:map";
+
+// --graupl-pagination-justify-content
+$pagination-justify-content: var(
+  --#{root-defaults.$prefix}pagination-justify-content,
+  center
+);
+
+// --graupl-pagination-margin-x
+$pagination-margin-x: var(
+  --#{root-defaults.$prefix}pagination-margin-x,
+  #{map.get(root-variables.$spacers, 0)}
+);
+
+// --graupl-pagination-margin-y
+$pagination-margin-y: var(
+  --#{root-defaults.$prefix}pagination-margin-y,
+  #{map.get(root-variables.$spacers, 0)}
+);
+
+// --graupl-pagination-margin
+$pagination-margin: var(
+  --#{root-defaults.$prefix}pagination-margin,
+  #{$pagination-margin-y} #{$pagination-margin-x}
+);
+
+// --graupl-pagination-padding-x
+$pagination-padding-x: var(
+  --#{root-defaults.$prefix}pagination-padding-x,
+  #{map.get(root-variables.$spacers, 0)}
+);
+
+// --graupl-pagination-padding-y
+$pagination-padding-y: var(
+  --#{root-defaults.$prefix}pagination-padding-y,
+  #{map.get(root-variables.$spacers, 0)}
+);
+
+// --graupl-pagination-padding
+$pagination-padding: var(
+  --#{root-defaults.$prefix}pagination-padding,
+  #{$pagination-padding-y} #{$pagination-padding-x}
+);
+
+// --graupl-pagination-column-gap
+$pagination-column-gap: var(
+  --#{root-defaults.$prefix}pagination-column-gap,
+  #{map.get(root-variables.$spacers, 2)}
+);
+
+// --graupl-pagination-row-gap
+$pagination-row-gap: var(
+  --#{root-defaults.$prefix}pagination-row-gap,
+  #{map.get(root-variables.$spacers, 2)}
+);
+
+// --graupl-pagination-gap
+$pagination-gap: var(
+  --#{root-defaults.$prefix}pagination-gap,
+  #{$pagination-row-gap} #{$pagination-column-gap}
+);
+
+// --graupl-pagination-link-min-width
+$pagination-link-min-width: var(
+  --#{root-defaults.$prefix}pagination-link-min-width,
+  #{root-defaults.$interactive-min-width}
+);
+
+// --graupl-pagination-link-min-height
+$pagination-link-min-height: var(
+  --#{root-defaults.$prefix}pagination-link-min-height,
+  #{root-defaults.$interactive-min-height}
+);
+
+// --graupl-pagination-link-padding-x
+$pagination-link-padding-x: var(
+  --#{root-defaults.$prefix}pagination-link-padding-x,
+  #{map.get(root-variables.$spacers, 4)}
+);
+
+// --graupl-pagination-link-padding-y
+$pagination-link-padding-y: var(
+  --#{root-defaults.$prefix}pagination-link-padding-y,
+  #{map.get(root-variables.$spacers, 2)}
+);
+
+// --graupl-pagination-link-padding
+$pagination-link-padding: var(
+  --#{root-defaults.$prefix}pagination-link-padding,
+  #{$pagination-link-padding-y} #{$pagination-link-padding-x}
+);
+
+// --graupl-pagination-link-font-size
+$pagination-link-font-size: var(
+  --#{root-defaults.$prefix}pagination-link-font-size,
+  #{typography.$font-size}
+);
+
+// --graupl-pagination-link-current-font-weight
+$pagination-link-current-font-weight: var(
+  --#{root-defaults.$prefix}pagination-link-current-font-weight,
+  #{typography.$font-weight-bold}
+);
+
+// --graupl-pagination-link-border-top-width
+$pagination-link-border-top-width: var(
+  --#{root-defaults.$prefix}pagination-link-border-top-width,
+  #{root-variables.$border-top-width}
+);
+
+// --graupl-pagination-link-border-right-width
+$pagination-link-border-right-width: var(
+  --#{root-defaults.$prefix}pagination-link-border-right-width,
+  #{root-variables.$border-right-width}
+);
+
+// --graupl-pagination-link-border-bottom-width
+$pagination-link-border-bottom-width: var(
+  --#{root-defaults.$prefix}pagination-link-border-bottom-width,
+  #{root-variables.$border-bottom-width}
+);
+
+// --graupl-pagination-link-border-left-width
+$pagination-link-border-left-width: var(
+  --#{root-defaults.$prefix}pagination-link-border-left-width,
+  #{root-variables.$border-left-width}
+);
+
+// --graupl-pagination-link-border-width
+$pagination-link-border-width: var(
+  --#{root-defaults.$prefix}pagination-link-border-width,
+  #{$pagination-link-border-top-width} #{$pagination-link-border-right-width}
+    #{$pagination-link-border-bottom-width}
+    #{$pagination-link-border-left-width}
+);
+
+// --graupl-pagination-link-border-top-style
+$pagination-link-border-top-style: var(
+  --#{root-defaults.$prefix}pagination-link-border-top-style,
+  #{root-variables.$border-top-style}
+);
+
+// --graupl-pagination-link-border-right-style
+$pagination-link-border-right-style: var(
+  --#{root-defaults.$prefix}pagination-link-border-right-style,
+  #{root-variables.$border-right-style}
+);
+
+// --graupl-pagination-link-border-bottom-style
+$pagination-link-border-bottom-style: var(
+  --#{root-defaults.$prefix}pagination-link-border-bottom-style,
+  #{root-variables.$border-bottom-style}
+);
+
+// --graupl-pagination-link-border-left-style
+$pagination-link-border-left-style: var(
+  --#{root-defaults.$prefix}pagination-link-border-left-style,
+  #{root-variables.$border-left-style}
+);
+
+// --graupl-pagination-link-border-style
+$pagination-link-border-style: var(
+  --#{root-defaults.$prefix}pagination-link-border-style,
+  #{$pagination-link-border-top-style} #{$pagination-link-border-right-style}
+    #{$pagination-link-border-bottom-style}
+    #{$pagination-link-border-left-style}
+);
+
+// --graupl-pagination-link-border-top-left-radius
+$pagination-link-border-top-left-radius: var(
+  --#{root-defaults.$prefix}pagination-link-border-top-left-radius,
+  #{root-variables.$border-top-left-radius}
+);
+
+// --graupl-pagination-link-border-top-right-radius
+$pagination-link-border-top-right-radius: var(
+  --#{root-defaults.$prefix}pagination-link-border-top-right-radius,
+  #{root-variables.$border-top-right-radius}
+);
+
+// --graupl-pagination-link-border-bottom-right-radius
+$pagination-link-border-bottom-right-radius: var(
+  --#{root-defaults.$prefix}pagination-link-border-bottom-right-radius,
+  #{root-variables.$border-bottom-right-radius}
+);
+
+// --graupl-pagination-link-border-bottom-left-radius
+$pagination-link-border-bottom-left-radius: var(
+  --#{root-defaults.$prefix}pagination-link-border-bottom-left-radius,
+  #{root-variables.$border-bottom-left-radius}
+);
+
+// --graupl-pagination-link-border-radius
+$pagination-link-border-radius: var(
+  --#{root-defaults.$prefix}pagination-link-border-radius,
+  #{$pagination-link-border-top-left-radius}
+    #{$pagination-link-border-top-right-radius}
+    #{$pagination-link-border-bottom-right-radius}
+    #{$pagination-link-border-bottom-left-radius}
+);
+
+// --graupl-pagination-link-border-color
+$pagination-link-border-color: var(
+  --#{root-defaults.$prefix}pagination-link-border-color,
+  currentColor
+);
+
+// --graupl-pagination-link-color
+$pagination-link-color: var(
+  --#{root-defaults.$prefix}pagination-link-color,
+  #{color.$color}
+);
+
+// --graupl-pagination-link-background
+$pagination-link-background: var(
+  --#{root-defaults.$prefix}pagination-link-background,
+  transparent
+);
+
+// --graupl-pagination-link-hover-color
+$pagination-link-hover-color: var(
+  --#{root-defaults.$prefix}pagination-link-hover-color,
+  #{$pagination-link-color}
+);
+
+// --graupl-pagination-link-hover-background
+$pagination-link-hover-background: var(
+  --#{root-defaults.$prefix}pagination-link-hover-background,
+  #{theme.get("primary", 200)}
+);
+
+// --graupl-pagination-link-current-color
+$pagination-link-current-color: var(
+  --#{root-defaults.$prefix}pagination-link-current-color,
+  #{color.$background}
+);
+
+// --graupl-pagination-link-current-background
+$pagination-link-current-background: var(
+  --#{root-defaults.$prefix}pagination-link-current-background,
+  #{color.$color}
+);
+
+// --graupl-pagination-link-disabled-color
+$pagination-link-disabled-color: var(
+  --#{root-defaults.$prefix}pagination-link-disabled-color,
+  #{button.$button-disabled-color}
+);
+
+// --graupl-pagination-link-disabled-background
+$pagination-link-disabled-background: var(
+  --#{root-defaults.$prefix}pagination-link-disabled-background,
+  #{button.$button-disabled-background}
+);
+
+// --graupl-pagination-link-disabled-border-color
+$pagination-link-disabled-border-color: var(
+  --#{root-defaults.$prefix}pagination-link-disabled-border-color,
+  #{button.$button-disabled-border-color}
+);

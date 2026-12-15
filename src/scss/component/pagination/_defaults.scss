@@ -1,0 +1,48 @@
+// @graupl/core pagination component default values.
+
+@use "../../defaults" as root-defaults;
+@use "../../functions/theme";
+@use "sass:map";
+
+$selector-base: root-defaults.$component-selector-base !default;
+$modifier-selector-base: root-defaults.$modifier-selector-base !default;
+$generate-base-theme-map: root-defaults.$generate-base-theme-maps !default;
+$themeable: true !default;
+$pagination-selector-base: $selector-base !default;
+$pagination-selector: "pagination" !default;
+$pagination-theme-selector-base: $modifier-selector-base !default;
+$pagination-theme-selector-prefix: "" !default;
+$pagination-item-selector-base: $selector-base !default;
+$pagination-item-selector: "pagination-item" !default;
+$pagination-link-selector-base: $selector-base !default;
+$pagination-link-selector: "pagination-link" !default;
+$pagination-ellipsis-selector-base: $selector-base !default;
+$pagination-ellipsis-selector: "pagination-ellipsis" !default;
+$pagination-ellipsis-label-selector-base: $selector-base !default;
+$pagination-ellipsis-label-selector: "pagination-ellipsis-label" !default;
+
+// Default shades for the generated palette modifiers.
+$-pagination-theme-mappings: (
+  link-color: 900,
+  link-border-color: 700,
+  link-hover-background: 200,
+  link-current-color: 100,
+  link-current-background: 900,
+  link-disabled-color: 200,
+  link-disabled-border-color: 200,
+);
+$pagination-theme-mappings: () !default;
+
+@if $generate-base-theme-map {
+  $pagination-theme-mappings: map.merge(
+    $-pagination-theme-mappings,
+    $pagination-theme-mappings
+  );
+}
+
+$-pagination-theme-map: theme.generate-property-map($pagination-theme-mappings);
+$pagination-theme-map: () !default;
+$pagination-theme-map: map.deep-merge(
+  $-pagination-theme-map,
+  $pagination-theme-map
+);

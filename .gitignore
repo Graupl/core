@@ -5,3 +5,4 @@ node_modules/
 tests/**/__screenshots__/**/*-darwin.png
 .vitest-attachments/
 .vitest/
+/demo/

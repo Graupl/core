@@ -13,6 +13,12 @@ Install the beta with `npm install @graupl/core@beta`. Import individual compone
 
 To compile the styles, enable Sass's Node package importer and use `@use "pkg:@graupl/core";`. Compiled CSS is available at `dist/css/graupl.css`.
 
+## Local demo
+
+Run `npm ci` to install the development dependencies, then run
+`npm run demo:dev` and open the URL Vite prints. The demo uses local Sass and
+the browser bundle in `dist/js`. Run `npm run build:js` after changing JavaScript.
+
 ## Documentation
 
 See the [Graupl documentation](https://graupl.dev/) for setup, examples, and reference guides.

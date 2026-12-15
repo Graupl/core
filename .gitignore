@@ -1,7 +1,29 @@
-node_modules/
-.DS_Store
+# Dependency directories.
+node_modules
+vendor
 
-# Local macOS browser screenshots.
-tests/**/__screenshots__/**/*-darwin.png
+# Generated files.
+demo
+
+# Generated documentation.
+docs/.vitepress/cache
+docs/.vitepress/dist
+
+# VSCode stuff.
+testing/flashpost
+
+# AI files
+.claude
+
+# Vitest
 .vitest-attachments/
 .vitest/
+
+# Local MacOS screenshots
+tests/**/__screenshots__/**/*-darwin.png
+
+# MacOS store files
+.DS_Store
+
+# Lock files
+composer.lock

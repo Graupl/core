@@ -136,7 +136,7 @@
     "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.3.0",
     "@eslint/js": "10.0.1",
-    "@rollup/plugin-babel": "7.2.0",
+    "@rollup/plugin-babel": "7.2.1",
     "@vitest/browser-playwright": "5.1.2",
     "@vitest/ui": "5.1.2",
     "accessible-menu-4": "npm:accessible-menu@4.5.0",

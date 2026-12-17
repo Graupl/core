@@ -1,25 +1,16 @@
-## [1.0.0-beta.62](https://github.com/Graupl/core/compare/v1.0.0-beta.61...v1.0.0-beta.62) (2026-11-27)
-
-
-### Features
-
-* **badge:** make badges fit their content ([7f3f086](https://github.com/Graupl/core/commit/7f3f0862fa46aa3e961ec7cab1f79e1e1aba7966))
-* **carousel:** add options for pauseOnFocus, resumeOnBlur, pauseOnEnter, and resumeOnLeave ([321cb3d](https://github.com/Graupl/core/commit/321cb3d290a04868f2da5220e2a043561a503470))
-* **navigation:** add accessible menu 5 support to generator ([7585989](https://github.com/Graupl/core/commit/7585989eef99eab438c290989a6f99e8060d95b8))
-
+## [1.0.0-beta.63](https://github.com/Graupl/core/compare/v1.0.0-beta.62...v1.0.0-beta.63) (2026-12-17)
 
 ### Bug Fixes
 
-* **carousel:** do not loop when loop is false ([3e4c87a](https://github.com/Graupl/core/commit/3e4c87a2d6955d53237d675631467b01a43bd9d0)), closes [#9](https://github.com/Graupl/core/issues/9)
-* **columns:** account for pixel rounding ([bc85cd4](https://github.com/Graupl/core/commit/bc85cd47057728098190d046cbe491ffe421de83))
-* **tables:** fix multiple font colour and background issues with headers ([15c15e4](https://github.com/Graupl/core/commit/15c15e4eea82e28d918911f677d3da052ad55a00))
-
-
-### Reverts
-
-* Revert "chore(release): 1.0.0-beta.62" ([36d8277](https://github.com/Graupl/core/commit/36d82773aef3cd463846ee8b3169770fa6c041ef))
-
+* **tooltip:** cancel expand and collapse events when delay is set to 0 ([a6f6ba5](https://github.com/Graupl/core/commit/a6f6ba5529b3db75dc474d68b0dd5a86033e75a3))
 
 ### Build System
 
-* **vite:** remove unused options ([0fe4592](https://github.com/Graupl/core/commit/0fe45923de64a80ebaced599d42fc2b11df8d819))
+* bump commitizen from 4.3.2 to 5.0.2 ([#27](https://github.com/Graupl/core/issues/27)) ([f33edcd](https://github.com/Graupl/core/commit/f33edcd528034e157dbfb8209495e6bf6bc76a63))
+* bump eslint-plugin-jsdoc from 65.6.2 to 65.8.2 ([#28](https://github.com/Graupl/core/issues/28)) ([ac0ee54](https://github.com/Graupl/core/commit/ac0ee541275c478dc8dfe2ae6d78179f20d24d1f))
+* bump globals from 17.14.0 to 17.15.0 ([#24](https://github.com/Graupl/core/issues/24)) ([d146b1f](https://github.com/Graupl/core/commit/d146b1fb4d3be1996542d84cc7fb23e21af6dc3c))
+* bump rolldown from 1.3.4 to 1.4.0 ([#26](https://github.com/Graupl/core/issues/26)) ([68d6af1](https://github.com/Graupl/core/commit/68d6af1d975375bb6588eb83aa0b9ba1f09a4cb9))
+* bump stylelint from 18.1.0 to 18.2.0 ([#25](https://github.com/Graupl/core/issues/25)) ([8f31a54](https://github.com/Graupl/core/commit/8f31a54804167a196269999e10956f5056a9072d))
+* **composer:** add information for packagist ([1538d74](https://github.com/Graupl/core/commit/1538d744f35949f08dafb1acc7c8240c4ce5fa64))
+* **npm:** update dependencies ([899bfff](https://github.com/Graupl/core/commit/899bfff17c8e65b7c6bd7e3a235423cd04e649eb))
+* update dependencies and config ([#34](https://github.com/Graupl/core/issues/34)) ([2290df0](https://github.com/Graupl/core/commit/2290df0e657dcd4bf9dbc432e2d8487db0432a36))

@@ -1,0 +1,15 @@
+{
+    "name": "graupl/core",
+    "description": "The core module of Graupl, providing essential styles and utilities.",
+    "type": "library",
+    "license": "GPL-3.0-or-later",
+    "authors": [
+        {
+            "name": "Nick Milton",
+            "email": "nick@ndjm.ca"
+        }
+    ],
+    "prefer-stable": true,
+    "minimum-stability": "dev",
+    "require": {}
+}

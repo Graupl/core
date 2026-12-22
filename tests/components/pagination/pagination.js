@@ -22,12 +22,30 @@ function directionLink(label, destination, available, rel) {
 
 export default {
   props: {
-    page: { type: Number, default: 1 },
-    lastPage: { type: Number, default: 3 },
-    items: { type: Array, default: () => [1, 2, 3] },
-    width: { type: String, default: "24rem" },
-    variant: { type: String, default: "" },
-    scheme: { type: String, default: "light-mode" },
+    page: {
+      type: Number,
+      default: 1,
+    },
+    lastPage: {
+      type: Number,
+      default: 3,
+    },
+    items: {
+      type: Array,
+      default: () => [1, 2, 3],
+    },
+    width: {
+      type: String,
+      default: "32rem",
+    },
+    scheme: {
+      type: String,
+      default: "light-mode",
+    },
+    state: {
+      type: String,
+      default: "",
+    },
   },
   setup(props) {
     return () =>
@@ -46,7 +64,7 @@ export default {
         },
         [
           h("nav", { "aria-label": "Search results pages" }, [
-            h("ul", { class: ["pagination", props.variant] }, [
+            h("ul", { class: "pagination" }, [
               directionLink("First", 1, props.page > 1),
               directionLink("Previous", props.page - 1, props.page > 1, "prev"),
               ...props.items.map((page) =>
@@ -63,7 +81,10 @@ export default {
                       h(
                         "a",
                         {
-                          class: "pagination-link",
+                          class: [
+                            "pagination-link",
+                            page === props.page + 1 ? props.state : "",
+                          ],
                           href: `?page=${page}`,
                           "aria-label": `Page ${page}`,
                           "aria-current":

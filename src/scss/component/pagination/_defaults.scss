@@ -1,13 +1,21 @@
 // @graupl/core pagination component default values.
+//
+// Generally, these should not be used directly when styling components unless a static value is needed.
+// They are mainly used to provide class selectors, fallbacks for custom properties, or loop values.
+//
+// They should not be used to define direct property values (i.e. font-size, color, etc.).
+// Those should be defined as custom properties in the `_variables.scss` file.
 
+@use "../../base/button/defaults" as button-defaults;
 @use "../../defaults" as root-defaults;
 @use "../../functions/theme";
 @use "sass:map";
 
+// Pagination selectors.
 $selector-base: root-defaults.$component-selector-base !default;
 $modifier-selector-base: root-defaults.$modifier-selector-base !default;
 $generate-base-theme-map: root-defaults.$generate-base-theme-maps !default;
-$themeable: true !default;
+$themeable: false !default;
 $pagination-selector-base: $selector-base !default;
 $pagination-selector: "pagination" !default;
 $pagination-theme-selector-base: $modifier-selector-base !default;
@@ -21,18 +29,34 @@ $pagination-ellipsis-selector: "pagination-ellipsis" !default;
 $pagination-ellipsis-label-selector-base: $selector-base !default;
 $pagination-ellipsis-label-selector: "pagination-ellipsis-label" !default;
 
-// Default shades for the generated palette modifiers.
+// Pagination link properties.
+$pagination-link-initial-transform: button-defaults.$button-initial-transform !default;
+$pagination-link-final-transform: button-defaults.$button-final-transform !default;
+$pagination-link-disabled-transform: $pagination-link-initial-transform !default;
+$pagination-link-initial-text-decoration: none !default;
+$pagination-link-final-text-decoration: $pagination-link-initial-text-decoration !default;
+$pagination-link-disabled-text-decoration: $pagination-link-initial-text-decoration !default;
+$pagination-link-current-text-decoration: underline !default;
+$pagination-link-initial-text-decoration-style: solid !default;
+$pagination-link-final-text-decoration-style: $pagination-link-initial-text-decoration-style !default;
+$pagination-link-disabled-text-decoration-style: $pagination-link-initial-text-decoration-style !default;
+
+// Pagination state theme defaults.
 $-pagination-theme-mappings: (
   link-color: 900,
   link-border-color: 700,
-  link-hover-background: 200,
-  link-current-color: 100,
-  link-current-background: 900,
+  link-hover-color: 100,
+  link-hover-background: 700,
+  link-hover-border-color: 700,
   link-disabled-color: 200,
   link-disabled-border-color: 200,
+  link-current-color: 100,
+  link-current-background: 900,
+  link-current-border-color: 700,
 );
 $pagination-theme-mappings: () !default;
 
+// Merge the custom pagination state theme map with the default one.
 @if $generate-base-theme-map {
   $pagination-theme-mappings: map.merge(
     $-pagination-theme-mappings,

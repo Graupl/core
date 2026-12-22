@@ -19,6 +19,8 @@ Run `npm ci` to install the development dependencies, then run
 `npm run demo:dev` and open the URL Vite prints. The demo uses local Sass and
 the browser bundle in `dist/js`. Run `npm run build:js` after changing JavaScript.
 
+Use `npm run demo:build` to build the demo and `npm run demo:preview` to preview the build.
+
 ## Documentation
 
 See the [Graupl documentation](https://graupl.dev/) for setup, examples, and reference guides.

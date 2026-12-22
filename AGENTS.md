@@ -4,18 +4,24 @@ Graupl Core is part of Graupl and Accessible Ecosystem.
 
 Read the [contribution guidelines](.github/CONTRIBUTING.md), [AI contribution policy](.github/AI_CONTRIBUTIONS.md), and [accessibility policy](.github/ACCESSIBILITY.md). Use [Unslop](skills/unslop/SKILL.md) for documentation, comments, and explanations.
 
-Follow [Accessible Ecosystem Core's project instructions](https://github.com/Accessible-Ecosystem/core/blob/1.x/AGENTS.md) where they apply. Have another agent independently review each change and resolve its findings before finishing.
+Follow [Accessible Ecosystem Core's project instructions](https://github.com/Accessible-Ecosystem/core/blob/1.x/AGENTS.md) where they apply.
 
 Keep JavaScript source in `src/js/`. Keep Sass source in `src/scss/` and public entry points in `scss/`. Preserve the package exports and compiled file paths that consumers use. Run the checks in the contribution guidelines and verify the packed package when changing its build or exports.
 
-Every browser test must be a visual regression test. Use Playwright and include a `toMatchScreenshot()` assertion in each browser test to compare rendered output against a screenshot baseline. Generate baselines on Linux to match CI.
+## Component styles
+
+- Before implementing a new or substantially changed component, identify comparable Graupl components. Review their `_defaults.scss`, `_variables.scss`, `_index.scss`, demo, documentation, and tests. Use them as references for selectors, custom properties, default values, layers, states, theme support, and responsive behavior. Explain component-specific departures from those patterns.
+- Use the existing base and theme mixins where the component shares their styling. Override only component-specific properties using scoped custom properties. Follow the shared state selectors, state modifier mixins, and patterns for changing custom properties.
+- When a styling problem originates in shared styles, check which other components are affected. Discuss shared fixes separately when they fall outside the scope of the component change.
+- When the user corrects a component pattern, check the rest of the changed files for the same issue. Have the independent reviewer compare the implementation, documentation, demo, and tests against the reference components and check the reasons for any departures.
 
 ## Documentation and examples
 
-- Verify documented option names, defaults, and behavior against the version the docs load. When an example demonstrates keyboard handling, timing, or what happens at a boundary, change the option and exercise that behavior in a browser.
-- Use consistent names and structure across related examples. Keep setup in each guide when that makes it easier to see which component the example creates, which options it passes, and how it disposes of the instance.
+- Match the in-code Sass reference structure and wording of comparable components, including selector lists, custom property and Sass variable tables, theme mapping sections, and markup examples.
+- Use static markup in demos for CSS-only components.
 
-## Component behavior and tests
+## Browser tests
 
-- Preserve inherited initialization, disposal, and event timing. Keep component-specific behavior in its own class and use Core's lifecycle helpers for listeners and deferred work.
-- Add focused coverage to the existing component suite. Exercise the behavior this component owns and rely on Core's tests for unchanged inherited behavior. When changing tests, have the reviewer compare the new assertions with the previous coverage.
+Every browser test must be a visual regression test. Use Playwright and include a `toMatchScreenshot()` assertion in each browser test to compare rendered output against a screenshot baseline. Generate baselines on Linux to match CI.
+
+- Keep each browser test focused on a single visual scenario. Follow existing screenshot test names, fixtures, state setup, and shared browser commands. Add non-visual assertions only when necessary to verify component-owned behavior that a screenshot cannot establish.

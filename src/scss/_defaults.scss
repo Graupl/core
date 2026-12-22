@@ -174,7 +174,8 @@ $-state-selectors: (
   active: ":active",
   disabled: ":disabled" "[disabled]" "[aria-disabled=true]",
   selected: "[aria-selected=true]",
-  current: "[aria-current=true]",
+  current:
+    ":is([aria-current=true], [aria-current=page], [aria-current=step], [aria-current=location], [aria-current=date], [aria-current=time])",
 );
 $-state-class-selectors: (
   visited: "#{$state-selector-base}visited",

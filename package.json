@@ -161,7 +161,7 @@
     "rolldown": "1.5.0",
     "rollup-plugin-esbuild": "6.2.1",
     "sass": "1.109.0",
-    "sass-embedded": "1.108.2",
+    "sass-embedded": "1.109.0",
     "stylelint": "18.2.0",
     "stylelint-config-property-sort-order-smacss": "12.0.0",
     "stylelint-config-sass-guidelines": "14.0.0",

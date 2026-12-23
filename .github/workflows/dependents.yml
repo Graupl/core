@@ -29,13 +29,13 @@ jobs:
 
     steps:
       - name: Checkout package
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           path: package
           persist-credentials: false
 
       - name: Checkout dependent project
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: ${{ matrix.project.repository }}
           ref: ${{ matrix.project.ref }}

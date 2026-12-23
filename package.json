@@ -132,7 +132,7 @@
     "test:run": "vitest run"
   },
   "dependencies": {
-    "@accessible-ecosystem/core": "^1.0.0-beta.14",
+    "@accessible-ecosystem/core": "^1.0.1",
     "@drupal/once": "git+https://git.drupalcode.org/issue/once-3466026.git#1ae06384d98d4c70c1e3ef5550ac7559e18e2342"
   },
   "devDependencies": {
@@ -142,8 +142,8 @@
     "@rollup/plugin-babel": "7.2.1",
     "@vitest/browser-playwright": "5.1.2",
     "@vitest/ui": "5.1.2",
-    "accessible-menu-4": "npm:accessible-menu@4.5.0",
-    "accessible-menu-5": "npm:accessible-menu@5.0.0-beta.7",
+    "accessible-menu-4": "npm:accessible-menu@4.5.1",
+    "accessible-menu-5": "npm:accessible-menu@5.0.0-rc.0",
     "commit-and-tag-version": "^13.5.0",
     "commitizen": "^5.0.2",
     "cz-conventional-changelog": "^6.1.3",
